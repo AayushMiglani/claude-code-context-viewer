@@ -1,0 +1,55 @@
+{
+  "name": "claude-code-context-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live TUI showing which Claude Code context is preloaded, which is metadata-only, and what a given message would pull in.",
+  "keywords": [
+    "claude-code",
+    "context",
+    "skills",
+    "mcp",
+    "tui",
+    "ink"
+  ],
+  "author": "AayushMiglani",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AayushMiglani/claude-code-context-viewer.git"
+  },
+  "homepage": "https://github.com/AayushMiglani/claude-code-context-viewer#readme",
+  "bugs": {
+    "url": "https://github.com/AayushMiglani/claude-code-context-viewer/issues"
+  },
+  "type": "module",
+  "bin": {
+    "ccx": "./dist/index.js"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "ink": "^6.0.1",
+    "react": "^19.1.0",
+    "yaml": "^2.7.1",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "@types/react": "^19.1.2",
+    "@vitest/coverage-v8": "^3.1.2",
+    "ink-testing-library": "^4.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.2"
+  }
+}
